@@ -1,0 +1,7 @@
+Matches = SUM(Sports[Matches])
+Wins = SUM(Sports[Wins])
+Win Rate = DIVIDE([Wins], [Matches])
+Training Hours = SUM(Sports[TrainingHours])
+Injury Days = SUM(Sports[InjuryDays])
+Attendance = SUM(Sports[Attendance])
+Ticket Revenue = SUM(Sports[TicketRevenueEUR])

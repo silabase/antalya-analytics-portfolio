@@ -1,0 +1,482 @@
+[
+  {
+    "Month": "Jan",
+    "Segment": "Leisure",
+    "Bookings": 104,
+    "RoomNights": 218,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 17876.0,
+    "Cancellations": 10,
+    "GuestScore": 4.55
+  },
+  {
+    "Month": "Jan",
+    "Segment": "Family",
+    "Bookings": 144,
+    "RoomNights": 324,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 31104.0,
+    "Cancellations": 16,
+    "GuestScore": 4.51
+  },
+  {
+    "Month": "Jan",
+    "Segment": "Couples",
+    "Bookings": 183,
+    "RoomNights": 439,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 48290.0,
+    "Cancellations": 22,
+    "GuestScore": 4.48
+  },
+  {
+    "Month": "Jan",
+    "Segment": "Business",
+    "Bookings": 223,
+    "RoomNights": 568,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 70432.0,
+    "Cancellations": 30,
+    "GuestScore": 4.44
+  },
+  {
+    "Month": "Feb",
+    "Segment": "Leisure",
+    "Bookings": 104,
+    "RoomNights": 218,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 18144.14,
+    "Cancellations": 10,
+    "GuestScore": 4.6
+  },
+  {
+    "Month": "Feb",
+    "Segment": "Family",
+    "Bookings": 143,
+    "RoomNights": 321,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 31278.24,
+    "Cancellations": 16,
+    "GuestScore": 4.57
+  },
+  {
+    "Month": "Feb",
+    "Segment": "Couples",
+    "Bookings": 181,
+    "RoomNights": 434,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 48456.1,
+    "Cancellations": 22,
+    "GuestScore": 4.53
+  },
+  {
+    "Month": "Feb",
+    "Segment": "Business",
+    "Bookings": 220,
+    "RoomNights": 561,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 70607.46,
+    "Cancellations": 29,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "Mar",
+    "Segment": "Leisure",
+    "Bookings": 119,
+    "RoomNights": 249,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 21030.54,
+    "Cancellations": 8,
+    "GuestScore": 4.6
+  },
+  {
+    "Month": "Mar",
+    "Segment": "Family",
+    "Bookings": 162,
+    "RoomNights": 364,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 35992.32,
+    "Cancellations": 14,
+    "GuestScore": 4.57
+  },
+  {
+    "Month": "Mar",
+    "Segment": "Couples",
+    "Bookings": 204,
+    "RoomNights": 489,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 55403.7,
+    "Cancellations": 20,
+    "GuestScore": 4.53
+  },
+  {
+    "Month": "Mar",
+    "Segment": "Business",
+    "Bookings": 247,
+    "RoomNights": 629,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 80335.88,
+    "Cancellations": 27,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "Apr",
+    "Segment": "Leisure",
+    "Bookings": 136,
+    "RoomNights": 285,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 24421.65,
+    "Cancellations": 10,
+    "GuestScore": 4.56
+  },
+  {
+    "Month": "Apr",
+    "Segment": "Family",
+    "Bookings": 185,
+    "RoomNights": 416,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 41733.12,
+    "Cancellations": 16,
+    "GuestScore": 4.52
+  },
+  {
+    "Month": "Apr",
+    "Segment": "Couples",
+    "Bookings": 233,
+    "RoomNights": 559,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 64257.05,
+    "Cancellations": 23,
+    "GuestScore": 4.49
+  },
+  {
+    "Month": "Apr",
+    "Segment": "Business",
+    "Bookings": 281,
+    "RoomNights": 716,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 92779.28,
+    "Cancellations": 31,
+    "GuestScore": 4.45
+  },
+  {
+    "Month": "May",
+    "Segment": "Leisure",
+    "Bookings": 159,
+    "RoomNights": 333,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 28944.36,
+    "Cancellations": 11,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "May",
+    "Segment": "Family",
+    "Bookings": 216,
+    "RoomNights": 486,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 49455.36,
+    "Cancellations": 18,
+    "GuestScore": 4.47
+  },
+  {
+    "Month": "May",
+    "Segment": "Couples",
+    "Bookings": 272,
+    "RoomNights": 652,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 76023.2,
+    "Cancellations": 26,
+    "GuestScore": 4.43
+  },
+  {
+    "Month": "May",
+    "Segment": "Business",
+    "Bookings": 328,
+    "RoomNights": 836,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 109883.84,
+    "Cancellations": 36,
+    "GuestScore": 4.4
+  },
+  {
+    "Month": "Jun",
+    "Segment": "Leisure",
+    "Bookings": 186,
+    "RoomNights": 390,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 34378.5,
+    "Cancellations": 13,
+    "GuestScore": 4.49
+  },
+  {
+    "Month": "Jun",
+    "Segment": "Family",
+    "Bookings": 251,
+    "RoomNights": 564,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 58204.8,
+    "Cancellations": 21,
+    "GuestScore": 4.46
+  },
+  {
+    "Month": "Jun",
+    "Segment": "Couples",
+    "Bookings": 315,
+    "RoomNights": 756,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 89397.0,
+    "Cancellations": 31,
+    "GuestScore": 4.42
+  },
+  {
+    "Month": "Jun",
+    "Segment": "Business",
+    "Bookings": 380,
+    "RoomNights": 968,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 129034.4,
+    "Cancellations": 42,
+    "GuestScore": 4.39
+  },
+  {
+    "Month": "Jul",
+    "Segment": "Leisure",
+    "Bookings": 213,
+    "RoomNights": 447,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 39952.86,
+    "Cancellations": 15,
+    "GuestScore": 4.53
+  },
+  {
+    "Month": "Jul",
+    "Segment": "Family",
+    "Bookings": 288,
+    "RoomNights": 648,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 67806.72,
+    "Cancellations": 25,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "Jul",
+    "Segment": "Couples",
+    "Bookings": 362,
+    "RoomNights": 868,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 104073.2,
+    "Cancellations": 35,
+    "GuestScore": 4.46
+  },
+  {
+    "Month": "Jul",
+    "Segment": "Business",
+    "Bookings": 436,
+    "RoomNights": 1111,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 150162.76,
+    "Cancellations": 48,
+    "GuestScore": 4.43
+  },
+  {
+    "Month": "Aug",
+    "Segment": "Leisure",
+    "Bookings": 221,
+    "RoomNights": 464,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 42043.04,
+    "Cancellations": 16,
+    "GuestScore": 4.59
+  },
+  {
+    "Month": "Aug",
+    "Segment": "Family",
+    "Bookings": 297,
+    "RoomNights": 668,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 70861.44,
+    "Cancellations": 25,
+    "GuestScore": 4.55
+  },
+  {
+    "Month": "Aug",
+    "Segment": "Couples",
+    "Bookings": 372,
+    "RoomNights": 892,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 108422.6,
+    "Cancellations": 36,
+    "GuestScore": 4.52
+  },
+  {
+    "Month": "Aug",
+    "Segment": "Business",
+    "Bookings": 448,
+    "RoomNights": 1142,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 156476.84,
+    "Cancellations": 49,
+    "GuestScore": 4.48
+  },
+  {
+    "Month": "Sep",
+    "Segment": "Leisure",
+    "Bookings": 198,
+    "RoomNights": 415,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 38113.6,
+    "Cancellations": 14,
+    "GuestScore": 4.61
+  },
+  {
+    "Month": "Sep",
+    "Segment": "Family",
+    "Bookings": 264,
+    "RoomNights": 594,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 63866.88,
+    "Cancellations": 22,
+    "GuestScore": 4.57
+  },
+  {
+    "Month": "Sep",
+    "Segment": "Couples",
+    "Bookings": 330,
+    "RoomNights": 792,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 97574.4,
+    "Cancellations": 32,
+    "GuestScore": 4.54
+  },
+  {
+    "Month": "Sep",
+    "Segment": "Business",
+    "Bookings": 396,
+    "RoomNights": 1009,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 140129.92,
+    "Cancellations": 43,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "Oct",
+    "Segment": "Leisure",
+    "Bookings": 176,
+    "RoomNights": 369,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 34342.83,
+    "Cancellations": 13,
+    "GuestScore": 4.57
+  },
+  {
+    "Month": "Oct",
+    "Segment": "Family",
+    "Bookings": 233,
+    "RoomNights": 524,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 57095.04,
+    "Cancellations": 20,
+    "GuestScore": 4.54
+  },
+  {
+    "Month": "Oct",
+    "Segment": "Couples",
+    "Bookings": 289,
+    "RoomNights": 693,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 86521.05,
+    "Cancellations": 28,
+    "GuestScore": 4.5
+  },
+  {
+    "Month": "Oct",
+    "Segment": "Business",
+    "Bookings": 346,
+    "RoomNights": 882,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 124132.68,
+    "Cancellations": 38,
+    "GuestScore": 4.47
+  },
+  {
+    "Month": "Nov",
+    "Segment": "Leisure",
+    "Bookings": 154,
+    "RoomNights": 323,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 30458.9,
+    "Cancellations": 15,
+    "GuestScore": 4.52
+  },
+  {
+    "Month": "Nov",
+    "Segment": "Family",
+    "Bookings": 202,
+    "RoomNights": 454,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 50121.6,
+    "Cancellations": 22,
+    "GuestScore": 4.48
+  },
+  {
+    "Month": "Nov",
+    "Segment": "Couples",
+    "Bookings": 249,
+    "RoomNights": 597,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 75520.5,
+    "Cancellations": 30,
+    "GuestScore": 4.45
+  },
+  {
+    "Month": "Nov",
+    "Segment": "Business",
+    "Bookings": 296,
+    "RoomNights": 754,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 107520.4,
+    "Cancellations": 40,
+    "GuestScore": 4.41
+  },
+  {
+    "Month": "Dec",
+    "Segment": "Leisure",
+    "Bookings": 151,
+    "RoomNights": 317,
+    "AvailableRoomNights": 378,
+    "RevenueEUR": 30283.01,
+    "Cancellations": 15,
+    "GuestScore": 4.49
+  },
+  {
+    "Month": "Dec",
+    "Segment": "Family",
+    "Bookings": 197,
+    "RoomNights": 443,
+    "AvailableRoomNights": 399,
+    "RevenueEUR": 49545.12,
+    "Cancellations": 22,
+    "GuestScore": 4.46
+  },
+  {
+    "Month": "Dec",
+    "Segment": "Couples",
+    "Bookings": 242,
+    "RoomNights": 580,
+    "AvailableRoomNights": 421,
+    "RevenueEUR": 74327.0,
+    "Cancellations": 30,
+    "GuestScore": 4.42
+  },
+  {
+    "Month": "Dec",
+    "Segment": "Business",
+    "Bookings": 287,
+    "RoomNights": 731,
+    "AvailableRoomNights": 442,
+    "RevenueEUR": 105600.26,
+    "Cancellations": 39,
+    "GuestScore": 4.39
+  }
+]

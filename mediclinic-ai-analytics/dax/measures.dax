@@ -1,0 +1,6 @@
+Appointments = SUM(Clinic[Appointments])
+No Shows = SUM(Clinic[NoShows])
+No-show Rate = DIVIDE([No Shows], [Appointments])
+Clinic Revenue = SUM(Clinic[RevenueEUR])
+Average Wait Minutes = AVERAGE(Clinic[AvgWaitMin])
+Patient Satisfaction = AVERAGE(Clinic[Satisfaction])

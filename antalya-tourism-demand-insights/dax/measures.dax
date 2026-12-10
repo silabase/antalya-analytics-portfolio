@@ -1,0 +1,6 @@
+Visitors = SUM(Tourism[Visitors])
+Bookings = SUM(Tourism[Bookings])
+Average Spend = AVERAGE(Tourism[AvgSpendEUR])
+Campaign Spend = SUM(Tourism[CampaignSpendEUR])
+Campaign Revenue = SUM(Tourism[CampaignRevenueEUR])
+Campaign ROI = DIVIDE([Campaign Revenue] - [Campaign Spend], [Campaign Spend])

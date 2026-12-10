@@ -1,0 +1,482 @@
+[
+  {
+    "Month": "Jan",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 41.8,
+    "InjuryDays": 1.4,
+    "Attendance": 612,
+    "TicketRevenueEUR": 4590.0
+  },
+  {
+    "Month": "Jan",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 50.4,
+    "InjuryDays": 2.9,
+    "Attendance": 799,
+    "TicketRevenueEUR": 6951.3
+  },
+  {
+    "Month": "Jan",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 59.0,
+    "InjuryDays": 4.4,
+    "Attendance": 986,
+    "TicketRevenueEUR": 9761.4
+  },
+  {
+    "Month": "Jan",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 67.7,
+    "InjuryDays": 5.9,
+    "Attendance": 1173,
+    "TicketRevenueEUR": 13020.3
+  },
+  {
+    "Month": "Feb",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 40.6,
+    "InjuryDays": 1.9,
+    "Attendance": 595,
+    "TicketRevenueEUR": 4462.5
+  },
+  {
+    "Month": "Feb",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 49.0,
+    "InjuryDays": 3.3,
+    "Attendance": 777,
+    "TicketRevenueEUR": 6759.9
+  },
+  {
+    "Month": "Feb",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 57.4,
+    "InjuryDays": 4.8,
+    "Attendance": 958,
+    "TicketRevenueEUR": 9484.2
+  },
+  {
+    "Month": "Feb",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 65.8,
+    "InjuryDays": 6.3,
+    "Attendance": 1141,
+    "TicketRevenueEUR": 12665.1
+  },
+  {
+    "Month": "Mar",
+    "Team": "First Team",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 45.2,
+    "InjuryDays": 2.6,
+    "Attendance": 663,
+    "TicketRevenueEUR": 4972.5
+  },
+  {
+    "Month": "Mar",
+    "Team": "U19 Academy",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 54.6,
+    "InjuryDays": 4.1,
+    "Attendance": 865,
+    "TicketRevenueEUR": 7525.5
+  },
+  {
+    "Month": "Mar",
+    "Team": "U17 Academy",
+    "Matches": 5,
+    "Wins": 1,
+    "TrainingHours": 64.0,
+    "InjuryDays": 5.6,
+    "Attendance": 1068,
+    "TicketRevenueEUR": 10573.2
+  },
+  {
+    "Month": "Mar",
+    "Team": "Women's Team",
+    "Matches": 5,
+    "Wins": 1,
+    "TrainingHours": 73.3,
+    "InjuryDays": 7.1,
+    "Attendance": 1271,
+    "TicketRevenueEUR": 14108.1
+  },
+  {
+    "Month": "Apr",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 51.0,
+    "InjuryDays": 1.8,
+    "Attendance": 748,
+    "TicketRevenueEUR": 5610.0
+  },
+  {
+    "Month": "Apr",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 61.6,
+    "InjuryDays": 3.4,
+    "Attendance": 976,
+    "TicketRevenueEUR": 8491.2
+  },
+  {
+    "Month": "Apr",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 72.2,
+    "InjuryDays": 5.0,
+    "Attendance": 1205,
+    "TicketRevenueEUR": 11929.5
+  },
+  {
+    "Month": "Apr",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 82.7,
+    "InjuryDays": 6.5,
+    "Attendance": 1434,
+    "TicketRevenueEUR": 15917.4
+  },
+  {
+    "Month": "May",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 59.2,
+    "InjuryDays": 2.7,
+    "Attendance": 867,
+    "TicketRevenueEUR": 6502.5
+  },
+  {
+    "Month": "May",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 71.4,
+    "InjuryDays": 4.3,
+    "Attendance": 1132,
+    "TicketRevenueEUR": 9848.4
+  },
+  {
+    "Month": "May",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 83.6,
+    "InjuryDays": 6.0,
+    "Attendance": 1397,
+    "TicketRevenueEUR": 13830.3
+  },
+  {
+    "Month": "May",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 95.9,
+    "InjuryDays": 7.6,
+    "Attendance": 1662,
+    "TicketRevenueEUR": 18448.2
+  },
+  {
+    "Month": "Jun",
+    "Team": "First Team",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 68.4,
+    "InjuryDays": 3.6,
+    "Attendance": 1003,
+    "TicketRevenueEUR": 7522.5
+  },
+  {
+    "Month": "Jun",
+    "Team": "U19 Academy",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 82.6,
+    "InjuryDays": 5.3,
+    "Attendance": 1309,
+    "TicketRevenueEUR": 11388.3
+  },
+  {
+    "Month": "Jun",
+    "Team": "U17 Academy",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 96.8,
+    "InjuryDays": 7.1,
+    "Attendance": 1616,
+    "TicketRevenueEUR": 15998.4
+  },
+  {
+    "Month": "Jun",
+    "Team": "Women's Team",
+    "Matches": 5,
+    "Wins": 2,
+    "TrainingHours": 110.9,
+    "InjuryDays": 8.8,
+    "Attendance": 1923,
+    "TicketRevenueEUR": 21345.3
+  },
+  {
+    "Month": "Jul",
+    "Team": "First Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 78.3,
+    "InjuryDays": 3.0,
+    "Attendance": 1147,
+    "TicketRevenueEUR": 8602.5
+  },
+  {
+    "Month": "Jul",
+    "Team": "U19 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 94.5,
+    "InjuryDays": 4.9,
+    "Attendance": 1498,
+    "TicketRevenueEUR": 13032.6
+  },
+  {
+    "Month": "Jul",
+    "Team": "U17 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 110.7,
+    "InjuryDays": 6.7,
+    "Attendance": 1849,
+    "TicketRevenueEUR": 18305.1
+  },
+  {
+    "Month": "Jul",
+    "Team": "Women's Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 126.9,
+    "InjuryDays": 8.5,
+    "Attendance": 2200,
+    "TicketRevenueEUR": 24420.0
+  },
+  {
+    "Month": "Aug",
+    "Team": "First Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 80.0,
+    "InjuryDays": 3.6,
+    "Attendance": 1173,
+    "TicketRevenueEUR": 8797.5
+  },
+  {
+    "Month": "Aug",
+    "Team": "U19 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 96.6,
+    "InjuryDays": 5.5,
+    "Attendance": 1531,
+    "TicketRevenueEUR": 13319.7
+  },
+  {
+    "Month": "Aug",
+    "Team": "U17 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 113.2,
+    "InjuryDays": 7.3,
+    "Attendance": 1890,
+    "TicketRevenueEUR": 18711.0
+  },
+  {
+    "Month": "Aug",
+    "Team": "Women's Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 129.7,
+    "InjuryDays": 9.2,
+    "Attendance": 2249,
+    "TicketRevenueEUR": 24963.9
+  },
+  {
+    "Month": "Sep",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 69.6,
+    "InjuryDays": 3.7,
+    "Attendance": 1020,
+    "TicketRevenueEUR": 7650.0
+  },
+  {
+    "Month": "Sep",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 84.0,
+    "InjuryDays": 5.4,
+    "Attendance": 1332,
+    "TicketRevenueEUR": 11588.4
+  },
+  {
+    "Month": "Sep",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 98.4,
+    "InjuryDays": 7.2,
+    "Attendance": 1644,
+    "TicketRevenueEUR": 16275.6
+  },
+  {
+    "Month": "Sep",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 112.8,
+    "InjuryDays": 8.9,
+    "Attendance": 1956,
+    "TicketRevenueEUR": 21711.6
+  },
+  {
+    "Month": "Oct",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 2,
+    "TrainingHours": 59.7,
+    "InjuryDays": 2.2,
+    "Attendance": 875,
+    "TicketRevenueEUR": 6562.5
+  },
+  {
+    "Month": "Oct",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 72.1,
+    "InjuryDays": 3.9,
+    "Attendance": 1143,
+    "TicketRevenueEUR": 9944.1
+  },
+  {
+    "Month": "Oct",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 84.5,
+    "InjuryDays": 5.5,
+    "Attendance": 1411,
+    "TicketRevenueEUR": 13968.9
+  },
+  {
+    "Month": "Oct",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 96.8,
+    "InjuryDays": 7.2,
+    "Attendance": 1678,
+    "TicketRevenueEUR": 18625.8
+  },
+  {
+    "Month": "Nov",
+    "Team": "First Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 49.9,
+    "InjuryDays": 2.3,
+    "Attendance": 731,
+    "TicketRevenueEUR": 5482.5
+  },
+  {
+    "Month": "Nov",
+    "Team": "U19 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 60.2,
+    "InjuryDays": 3.8,
+    "Attendance": 954,
+    "TicketRevenueEUR": 8299.8
+  },
+  {
+    "Month": "Nov",
+    "Team": "U17 Academy",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 70.5,
+    "InjuryDays": 5.4,
+    "Attendance": 1178,
+    "TicketRevenueEUR": 11662.2
+  },
+  {
+    "Month": "Nov",
+    "Team": "Women's Team",
+    "Matches": 4,
+    "Wins": 1,
+    "TrainingHours": 80.8,
+    "InjuryDays": 7.0,
+    "Attendance": 1401,
+    "TicketRevenueEUR": 15551.1
+  },
+  {
+    "Month": "Dec",
+    "Team": "First Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 47.6,
+    "InjuryDays": 2.7,
+    "Attendance": 697,
+    "TicketRevenueEUR": 5227.5
+  },
+  {
+    "Month": "Dec",
+    "Team": "U19 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 57.4,
+    "InjuryDays": 4.2,
+    "Attendance": 910,
+    "TicketRevenueEUR": 7917.0
+  },
+  {
+    "Month": "Dec",
+    "Team": "U17 Academy",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 67.2,
+    "InjuryDays": 5.7,
+    "Attendance": 1123,
+    "TicketRevenueEUR": 11117.7
+  },
+  {
+    "Month": "Dec",
+    "Team": "Women's Team",
+    "Matches": 3,
+    "Wins": 1,
+    "TrainingHours": 77.1,
+    "InjuryDays": 7.3,
+    "Attendance": 1336,
+    "TicketRevenueEUR": 14829.6
+  }
+]

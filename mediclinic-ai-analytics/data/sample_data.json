@@ -1,0 +1,434 @@
+[
+  {
+    "Month": "Jan",
+    "Department": "Cardiology",
+    "Appointments": 187,
+    "NoShows": 14,
+    "RevenueEUR": 9724,
+    "AvgWaitMin": 18.0,
+    "Satisfaction": 4.67
+  },
+  {
+    "Month": "Jan",
+    "Department": "Dental",
+    "Appointments": 241,
+    "NoShows": 20,
+    "RevenueEUR": 16870,
+    "AvgWaitMin": 22.0,
+    "Satisfaction": 4.55
+  },
+  {
+    "Month": "Jan",
+    "Department": "Dermatology",
+    "Appointments": 295,
+    "NoShows": 27,
+    "RevenueEUR": 25960,
+    "AvgWaitMin": 26.0,
+    "Satisfaction": 4.42
+  },
+  {
+    "Month": "Jan",
+    "Department": "Physiotherapy",
+    "Appointments": 349,
+    "NoShows": 35,
+    "RevenueEUR": 36994,
+    "AvgWaitMin": 30.0,
+    "Satisfaction": 4.29
+  },
+  {
+    "Month": "Feb",
+    "Department": "Cardiology",
+    "Appointments": 186,
+    "NoShows": 14,
+    "RevenueEUR": 9672,
+    "AvgWaitMin": 19.7,
+    "Satisfaction": 4.65
+  },
+  {
+    "Month": "Feb",
+    "Department": "Dental",
+    "Appointments": 238,
+    "NoShows": 20,
+    "RevenueEUR": 16660,
+    "AvgWaitMin": 23.7,
+    "Satisfaction": 4.53
+  },
+  {
+    "Month": "Feb",
+    "Department": "Dermatology",
+    "Appointments": 291,
+    "NoShows": 27,
+    "RevenueEUR": 25608,
+    "AvgWaitMin": 27.7,
+    "Satisfaction": 4.4
+  },
+  {
+    "Month": "Feb",
+    "Department": "Physiotherapy",
+    "Appointments": 343,
+    "NoShows": 34,
+    "RevenueEUR": 36358,
+    "AvgWaitMin": 31.7,
+    "Satisfaction": 4.27
+  },
+  {
+    "Month": "Mar",
+    "Department": "Cardiology",
+    "Appointments": 210,
+    "NoShows": 13,
+    "RevenueEUR": 10920,
+    "AvgWaitMin": 21.4,
+    "Satisfaction": 4.63
+  },
+  {
+    "Month": "Mar",
+    "Department": "Dental",
+    "Appointments": 269,
+    "NoShows": 19,
+    "RevenueEUR": 18830,
+    "AvgWaitMin": 25.4,
+    "Satisfaction": 4.51
+  },
+  {
+    "Month": "Mar",
+    "Department": "Dermatology",
+    "Appointments": 327,
+    "NoShows": 26,
+    "RevenueEUR": 28776,
+    "AvgWaitMin": 29.4,
+    "Satisfaction": 4.38
+  },
+  {
+    "Month": "Mar",
+    "Department": "Physiotherapy",
+    "Appointments": 386,
+    "NoShows": 34,
+    "RevenueEUR": 40916,
+    "AvgWaitMin": 33.4,
+    "Satisfaction": 4.25
+  },
+  {
+    "Month": "Apr",
+    "Department": "Cardiology",
+    "Appointments": 240,
+    "NoShows": 15,
+    "RevenueEUR": 12480,
+    "AvgWaitMin": 18.0,
+    "Satisfaction": 4.67
+  },
+  {
+    "Month": "Apr",
+    "Department": "Dental",
+    "Appointments": 306,
+    "NoShows": 22,
+    "RevenueEUR": 21420,
+    "AvgWaitMin": 22.0,
+    "Satisfaction": 4.55
+  },
+  {
+    "Month": "Apr",
+    "Department": "Dermatology",
+    "Appointments": 372,
+    "NoShows": 30,
+    "RevenueEUR": 32736,
+    "AvgWaitMin": 26.0,
+    "Satisfaction": 4.42
+  },
+  {
+    "Month": "Apr",
+    "Department": "Physiotherapy",
+    "Appointments": 438,
+    "NoShows": 38,
+    "RevenueEUR": 46428,
+    "AvgWaitMin": 30.0,
+    "Satisfaction": 4.29
+  },
+  {
+    "Month": "May",
+    "Department": "Cardiology",
+    "Appointments": 281,
+    "NoShows": 18,
+    "RevenueEUR": 14612,
+    "AvgWaitMin": 19.9,
+    "Satisfaction": 4.65
+  },
+  {
+    "Month": "May",
+    "Department": "Dental",
+    "Appointments": 357,
+    "NoShows": 26,
+    "RevenueEUR": 24990,
+    "AvgWaitMin": 23.9,
+    "Satisfaction": 4.52
+  },
+  {
+    "Month": "May",
+    "Department": "Dermatology",
+    "Appointments": 434,
+    "NoShows": 35,
+    "RevenueEUR": 38192,
+    "AvgWaitMin": 27.9,
+    "Satisfaction": 4.4
+  },
+  {
+    "Month": "May",
+    "Department": "Physiotherapy",
+    "Appointments": 510,
+    "NoShows": 45,
+    "RevenueEUR": 54060,
+    "AvgWaitMin": 31.9,
+    "Satisfaction": 4.27
+  },
+  {
+    "Month": "Jun",
+    "Department": "Cardiology",
+    "Appointments": 326,
+    "NoShows": 21,
+    "RevenueEUR": 16952,
+    "AvgWaitMin": 23.6,
+    "Satisfaction": 4.61
+  },
+  {
+    "Month": "Jun",
+    "Department": "Dental",
+    "Appointments": 415,
+    "NoShows": 30,
+    "RevenueEUR": 29050,
+    "AvgWaitMin": 27.6,
+    "Satisfaction": 4.48
+  },
+  {
+    "Month": "Jun",
+    "Department": "Dermatology",
+    "Appointments": 503,
+    "NoShows": 40,
+    "RevenueEUR": 44264,
+    "AvgWaitMin": 31.6,
+    "Satisfaction": 4.35
+  },
+  {
+    "Month": "Jun",
+    "Department": "Physiotherapy",
+    "Appointments": 592,
+    "NoShows": 52,
+    "RevenueEUR": 62752,
+    "AvgWaitMin": 35.6,
+    "Satisfaction": 4.22
+  },
+  {
+    "Month": "Jul",
+    "Department": "Cardiology",
+    "Appointments": 375,
+    "NoShows": 24,
+    "RevenueEUR": 19500,
+    "AvgWaitMin": 22.2,
+    "Satisfaction": 4.62
+  },
+  {
+    "Month": "Jul",
+    "Department": "Dental",
+    "Appointments": 476,
+    "NoShows": 34,
+    "RevenueEUR": 33320,
+    "AvgWaitMin": 26.2,
+    "Satisfaction": 4.5
+  },
+  {
+    "Month": "Jul",
+    "Department": "Dermatology",
+    "Appointments": 577,
+    "NoShows": 46,
+    "RevenueEUR": 50776,
+    "AvgWaitMin": 30.2,
+    "Satisfaction": 4.37
+  },
+  {
+    "Month": "Jul",
+    "Department": "Physiotherapy",
+    "Appointments": 678,
+    "NoShows": 60,
+    "RevenueEUR": 71868,
+    "AvgWaitMin": 34.2,
+    "Satisfaction": 4.24
+  },
+  {
+    "Month": "Aug",
+    "Department": "Cardiology",
+    "Appointments": 386,
+    "NoShows": 25,
+    "RevenueEUR": 20072,
+    "AvgWaitMin": 24.3,
+    "Satisfaction": 4.6
+  },
+  {
+    "Month": "Aug",
+    "Department": "Dental",
+    "Appointments": 490,
+    "NoShows": 35,
+    "RevenueEUR": 34300,
+    "AvgWaitMin": 28.3,
+    "Satisfaction": 4.47
+  },
+  {
+    "Month": "Aug",
+    "Department": "Dermatology",
+    "Appointments": 593,
+    "NoShows": 48,
+    "RevenueEUR": 52184,
+    "AvgWaitMin": 32.3,
+    "Satisfaction": 4.34
+  },
+  {
+    "Month": "Aug",
+    "Department": "Physiotherapy",
+    "Appointments": 697,
+    "NoShows": 62,
+    "RevenueEUR": 73882,
+    "AvgWaitMin": 36.3,
+    "Satisfaction": 4.21
+  },
+  {
+    "Month": "Sep",
+    "Department": "Cardiology",
+    "Appointments": 344,
+    "NoShows": 22,
+    "RevenueEUR": 17888,
+    "AvgWaitMin": 23.8,
+    "Satisfaction": 4.6
+  },
+  {
+    "Month": "Sep",
+    "Department": "Dental",
+    "Appointments": 434,
+    "NoShows": 31,
+    "RevenueEUR": 30380,
+    "AvgWaitMin": 27.8,
+    "Satisfaction": 4.48
+  },
+  {
+    "Month": "Sep",
+    "Department": "Dermatology",
+    "Appointments": 524,
+    "NoShows": 42,
+    "RevenueEUR": 46112,
+    "AvgWaitMin": 31.8,
+    "Satisfaction": 4.35
+  },
+  {
+    "Month": "Sep",
+    "Department": "Physiotherapy",
+    "Appointments": 614,
+    "NoShows": 54,
+    "RevenueEUR": 65084,
+    "AvgWaitMin": 35.8,
+    "Satisfaction": 4.22
+  },
+  {
+    "Month": "Oct",
+    "Department": "Cardiology",
+    "Appointments": 303,
+    "NoShows": 19,
+    "RevenueEUR": 15756,
+    "AvgWaitMin": 18.4,
+    "Satisfaction": 4.67
+  },
+  {
+    "Month": "Oct",
+    "Department": "Dental",
+    "Appointments": 381,
+    "NoShows": 27,
+    "RevenueEUR": 26670,
+    "AvgWaitMin": 22.4,
+    "Satisfaction": 4.54
+  },
+  {
+    "Month": "Oct",
+    "Department": "Dermatology",
+    "Appointments": 458,
+    "NoShows": 37,
+    "RevenueEUR": 40304,
+    "AvgWaitMin": 26.4,
+    "Satisfaction": 4.41
+  },
+  {
+    "Month": "Oct",
+    "Department": "Physiotherapy",
+    "Appointments": 535,
+    "NoShows": 47,
+    "RevenueEUR": 56710,
+    "AvgWaitMin": 30.4,
+    "Satisfaction": 4.29
+  },
+  {
+    "Month": "Nov",
+    "Department": "Cardiology",
+    "Appointments": 263,
+    "NoShows": 17,
+    "RevenueEUR": 13676,
+    "AvgWaitMin": 19.7,
+    "Satisfaction": 4.65
+  },
+  {
+    "Month": "Nov",
+    "Department": "Dental",
+    "Appointments": 328,
+    "NoShows": 23,
+    "RevenueEUR": 22960,
+    "AvgWaitMin": 23.7,
+    "Satisfaction": 4.53
+  },
+  {
+    "Month": "Nov",
+    "Department": "Dermatology",
+    "Appointments": 392,
+    "NoShows": 31,
+    "RevenueEUR": 34496,
+    "AvgWaitMin": 27.7,
+    "Satisfaction": 4.4
+  },
+  {
+    "Month": "Nov",
+    "Department": "Physiotherapy",
+    "Appointments": 457,
+    "NoShows": 40,
+    "RevenueEUR": 48442,
+    "AvgWaitMin": 31.7,
+    "Satisfaction": 4.27
+  },
+  {
+    "Month": "Dec",
+    "Department": "Cardiology",
+    "Appointments": 257,
+    "NoShows": 16,
+    "RevenueEUR": 13364,
+    "AvgWaitMin": 21.4,
+    "Satisfaction": 4.63
+  },
+  {
+    "Month": "Dec",
+    "Department": "Dental",
+    "Appointments": 318,
+    "NoShows": 23,
+    "RevenueEUR": 22260,
+    "AvgWaitMin": 25.4,
+    "Satisfaction": 4.51
+  },
+  {
+    "Month": "Dec",
+    "Department": "Dermatology",
+    "Appointments": 380,
+    "NoShows": 30,
+    "RevenueEUR": 33440,
+    "AvgWaitMin": 29.4,
+    "Satisfaction": 4.38
+  },
+  {
+    "Month": "Dec",
+    "Department": "Physiotherapy",
+    "Appointments": 441,
+    "NoShows": 39,
+    "RevenueEUR": 46746,
+    "AvgWaitMin": 33.4,
+    "Satisfaction": 4.25
+  }
+]

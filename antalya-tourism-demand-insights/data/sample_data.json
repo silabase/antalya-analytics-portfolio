@@ -1,0 +1,434 @@
+[
+  {
+    "Month": "Jan",
+    "OriginMarket": "Germany",
+    "Visitors": 9000,
+    "Bookings": 1170,
+    "AvgSpendEUR": 390.0,
+    "CampaignSpendEUR": 4200,
+    "CampaignRevenueEUR": 10080.0
+  },
+  {
+    "Month": "Jan",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 11762,
+    "Bookings": 1623,
+    "AvgSpendEUR": 445.0,
+    "CampaignSpendEUR": 5100,
+    "CampaignRevenueEUR": 13742.03
+  },
+  {
+    "Month": "Jan",
+    "OriginMarket": "Türkiye",
+    "Visitors": 14359,
+    "Bookings": 2096,
+    "AvgSpendEUR": 500.0,
+    "CampaignSpendEUR": 6000,
+    "CampaignRevenueEUR": 16309.52
+  },
+  {
+    "Month": "Jan",
+    "OriginMarket": "Russia",
+    "Visitors": 16618,
+    "Bookings": 2559,
+    "AvgSpendEUR": 555.0,
+    "CampaignSpendEUR": 6900,
+    "CampaignRevenueEUR": 16900.8
+  },
+  {
+    "Month": "Feb",
+    "OriginMarket": "Germany",
+    "Visitors": 8934,
+    "Bookings": 1161,
+    "AvgSpendEUR": 398.63,
+    "CampaignSpendEUR": 4320,
+    "CampaignRevenueEUR": 11640.3
+  },
+  {
+    "Month": "Feb",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 11454,
+    "Bookings": 1580,
+    "AvgSpendEUR": 453.63,
+    "CampaignSpendEUR": 5220,
+    "CampaignRevenueEUR": 14189.29
+  },
+  {
+    "Month": "Feb",
+    "OriginMarket": "Türkiye",
+    "Visitors": 13698,
+    "Bookings": 1999,
+    "AvgSpendEUR": 508.63,
+    "CampaignSpendEUR": 6120,
+    "CampaignRevenueEUR": 14990.28
+  },
+  {
+    "Month": "Feb",
+    "OriginMarket": "Russia",
+    "Visitors": 15795,
+    "Bookings": 2432,
+    "AvgSpendEUR": 563.63,
+    "CampaignSpendEUR": 7020,
+    "CampaignRevenueEUR": 14988.54
+  },
+  {
+    "Month": "Mar",
+    "OriginMarket": "Germany",
+    "Visitors": 9971,
+    "Bookings": 1296,
+    "AvgSpendEUR": 405.15,
+    "CampaignSpendEUR": 4440,
+    "CampaignRevenueEUR": 12069.05
+  },
+  {
+    "Month": "Mar",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 12524,
+    "Bookings": 1728,
+    "AvgSpendEUR": 460.15,
+    "CampaignSpendEUR": 5340,
+    "CampaignRevenueEUR": 13079.75
+  },
+  {
+    "Month": "Mar",
+    "OriginMarket": "Türkiye",
+    "Visitors": 14922,
+    "Bookings": 2178,
+    "AvgSpendEUR": 515.15,
+    "CampaignSpendEUR": 6240,
+    "CampaignRevenueEUR": 13323.14
+  },
+  {
+    "Month": "Mar",
+    "OriginMarket": "Russia",
+    "Visitors": 17509,
+    "Bookings": 2696,
+    "AvgSpendEUR": 570.15,
+    "CampaignSpendEUR": 7140,
+    "CampaignRevenueEUR": 14739.65
+  },
+  {
+    "Month": "Apr",
+    "OriginMarket": "Germany",
+    "Visitors": 11038,
+    "Bookings": 1434,
+    "AvgSpendEUR": 407.95,
+    "CampaignSpendEUR": 4560,
+    "CampaignRevenueEUR": 11169.23
+  },
+  {
+    "Month": "Apr",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 13813,
+    "Bookings": 1906,
+    "AvgSpendEUR": 462.95,
+    "CampaignSpendEUR": 5460,
+    "CampaignRevenueEUR": 11657.75
+  },
+  {
+    "Month": "Apr",
+    "OriginMarket": "Türkiye",
+    "Visitors": 16748,
+    "Bookings": 2445,
+    "AvgSpendEUR": 517.95,
+    "CampaignSpendEUR": 6360,
+    "CampaignRevenueEUR": 13129.43
+  },
+  {
+    "Month": "Apr",
+    "OriginMarket": "Russia",
+    "Visitors": 20098,
+    "Bookings": 3095,
+    "AvgSpendEUR": 572.95,
+    "CampaignSpendEUR": 7260,
+    "CampaignRevenueEUR": 16714.01
+  },
+  {
+    "Month": "May",
+    "OriginMarket": "Germany",
+    "Visitors": 12508,
+    "Bookings": 1626,
+    "AvgSpendEUR": 406.37,
+    "CampaignSpendEUR": 4680,
+    "CampaignRevenueEUR": 9992.36
+  },
+  {
+    "Month": "May",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 15928,
+    "Bookings": 2198,
+    "AvgSpendEUR": 461.37,
+    "CampaignSpendEUR": 5580,
+    "CampaignRevenueEUR": 11519.22
+  },
+  {
+    "Month": "May",
+    "OriginMarket": "Türkiye",
+    "Visitors": 19751,
+    "Bookings": 2883,
+    "AvgSpendEUR": 516.37,
+    "CampaignSpendEUR": 6480,
+    "CampaignRevenueEUR": 14918.29
+  },
+  {
+    "Month": "May",
+    "OriginMarket": "Russia",
+    "Visitors": 23845,
+    "Bookings": 3672,
+    "AvgSpendEUR": 571.37,
+    "CampaignSpendEUR": 7380,
+    "CampaignRevenueEUR": 19409.0
+  },
+  {
+    "Month": "Jun",
+    "OriginMarket": "Germany",
+    "Visitors": 14396,
+    "Bookings": 1871,
+    "AvgSpendEUR": 400.77,
+    "CampaignSpendEUR": 4800,
+    "CampaignRevenueEUR": 9909.01
+  },
+  {
+    "Month": "Jun",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 18748,
+    "Bookings": 2587,
+    "AvgSpendEUR": 455.77,
+    "CampaignSpendEUR": 5700,
+    "CampaignRevenueEUR": 13122.57
+  },
+  {
+    "Month": "Jun",
+    "OriginMarket": "Türkiye",
+    "Visitors": 23387,
+    "Bookings": 3414,
+    "AvgSpendEUR": 510.77,
+    "CampaignSpendEUR": 6600,
+    "CampaignRevenueEUR": 17357.64
+  },
+  {
+    "Month": "Jun",
+    "OriginMarket": "Russia",
+    "Visitors": 27811,
+    "Bookings": 4282,
+    "AvgSpendEUR": 565.77,
+    "CampaignSpendEUR": 7500,
+    "CampaignRevenueEUR": 20597.07
+  },
+  {
+    "Month": "Jul",
+    "OriginMarket": "Germany",
+    "Visitors": 16757,
+    "Bookings": 2178,
+    "AvgSpendEUR": 392.54,
+    "CampaignSpendEUR": 4920,
+    "CampaignRevenueEUR": 11326.85
+  },
+  {
+    "Month": "Jul",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 21954,
+    "Bookings": 3029,
+    "AvgSpendEUR": 447.54,
+    "CampaignSpendEUR": 5820,
+    "CampaignRevenueEUR": 15306.28
+  },
+  {
+    "Month": "Jul",
+    "OriginMarket": "Türkiye",
+    "Visitors": 26976,
+    "Bookings": 3938,
+    "AvgSpendEUR": 502.54,
+    "CampaignSpendEUR": 6720,
+    "CampaignRevenueEUR": 18454.97
+  },
+  {
+    "Month": "Jul",
+    "OriginMarket": "Russia",
+    "Visitors": 31369,
+    "Bookings": 4830,
+    "AvgSpendEUR": 557.54,
+    "CampaignSpendEUR": 7620,
+    "CampaignRevenueEUR": 19387.12
+  },
+  {
+    "Month": "Aug",
+    "OriginMarket": "Germany",
+    "Visitors": 17533,
+    "Bookings": 2279,
+    "AvgSpendEUR": 383.69,
+    "CampaignSpendEUR": 5040,
+    "CampaignRevenueEUR": 13254.92
+  },
+  {
+    "Month": "Aug",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 22626,
+    "Bookings": 3122,
+    "AvgSpendEUR": 438.69,
+    "CampaignSpendEUR": 5940,
+    "CampaignRevenueEUR": 16312.88
+  },
+  {
+    "Month": "Aug",
+    "OriginMarket": "Türkiye",
+    "Visitors": 27187,
+    "Bookings": 3969,
+    "AvgSpendEUR": 493.69,
+    "CampaignSpendEUR": 6840,
+    "CampaignRevenueEUR": 17402.61
+  },
+  {
+    "Month": "Aug",
+    "OriginMarket": "Russia",
+    "Visitors": 31308,
+    "Bookings": 4821,
+    "AvgSpendEUR": 548.69,
+    "CampaignSpendEUR": 7740,
+    "CampaignRevenueEUR": 17102.25
+  },
+  {
+    "Month": "Sep",
+    "OriginMarket": "Germany",
+    "Visitors": 15371,
+    "Bookings": 1998,
+    "AvgSpendEUR": 376.38,
+    "CampaignSpendEUR": 5160,
+    "CampaignRevenueEUR": 14170.78
+  },
+  {
+    "Month": "Sep",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 19397,
+    "Bookings": 2676,
+    "AvgSpendEUR": 431.38,
+    "CampaignSpendEUR": 6060,
+    "CampaignRevenueEUR": 15418.1
+  },
+  {
+    "Month": "Sep",
+    "OriginMarket": "Türkiye",
+    "Visitors": 23081,
+    "Bookings": 3369,
+    "AvgSpendEUR": 486.38,
+    "CampaignSpendEUR": 6960,
+    "CampaignRevenueEUR": 15378.76
+  },
+  {
+    "Month": "Sep",
+    "OriginMarket": "Russia",
+    "Visitors": 26910,
+    "Bookings": 4144,
+    "AvgSpendEUR": 541.38,
+    "CampaignSpendEUR": 7860,
+    "CampaignRevenueEUR": 16113.03
+  },
+  {
+    "Month": "Oct",
+    "OriginMarket": "Germany",
+    "Visitors": 13007,
+    "Bookings": 1690,
+    "AvgSpendEUR": 372.4,
+    "CampaignSpendEUR": 5280,
+    "CampaignRevenueEUR": 13433.59
+  },
+  {
+    "Month": "Oct",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 16255,
+    "Bookings": 2243,
+    "AvgSpendEUR": 427.4,
+    "CampaignSpendEUR": 6180,
+    "CampaignRevenueEUR": 13655.28
+  },
+  {
+    "Month": "Oct",
+    "OriginMarket": "Türkiye",
+    "Visitors": 19582,
+    "Bookings": 2858,
+    "AvgSpendEUR": 482.4,
+    "CampaignSpendEUR": 7080,
+    "CampaignRevenueEUR": 14514.02
+  },
+  {
+    "Month": "Oct",
+    "OriginMarket": "Russia",
+    "Visitors": 23372,
+    "Bookings": 3599,
+    "AvgSpendEUR": 537.4,
+    "CampaignSpendEUR": 7980,
+    "CampaignRevenueEUR": 17653.35
+  },
+  {
+    "Month": "Nov",
+    "OriginMarket": "Germany",
+    "Visitors": 10603,
+    "Bookings": 1378,
+    "AvgSpendEUR": 372.74,
+    "CampaignSpendEUR": 5400,
+    "CampaignRevenueEUR": 11931.8
+  },
+  {
+    "Month": "Nov",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 13416,
+    "Bookings": 1851,
+    "AvgSpendEUR": 427.74,
+    "CampaignSpendEUR": 6300,
+    "CampaignRevenueEUR": 12915.02
+  },
+  {
+    "Month": "Nov",
+    "OriginMarket": "Türkiye",
+    "Visitors": 16545,
+    "Bookings": 2415,
+    "AvgSpendEUR": 482.74,
+    "CampaignSpendEUR": 7200,
+    "CampaignRevenueEUR": 15927.84
+  },
+  {
+    "Month": "Nov",
+    "OriginMarket": "Russia",
+    "Visitors": 19987,
+    "Bookings": 3077,
+    "AvgSpendEUR": 537.74,
+    "CampaignSpendEUR": 8100,
+    "CampaignRevenueEUR": 20631.17
+  },
+  {
+    "Month": "Dec",
+    "OriginMarket": "Germany",
+    "Visitors": 9993,
+    "Bookings": 1299,
+    "AvgSpendEUR": 377.3,
+    "CampaignSpendEUR": 5520,
+    "CampaignRevenueEUR": 11316.02
+  },
+  {
+    "Month": "Dec",
+    "OriginMarket": "United Kingdom",
+    "Visitors": 12944,
+    "Bookings": 1786,
+    "AvgSpendEUR": 432.3,
+    "CampaignSpendEUR": 6420,
+    "CampaignRevenueEUR": 14202.32
+  },
+  {
+    "Month": "Dec",
+    "OriginMarket": "Türkiye",
+    "Visitors": 16157,
+    "Bookings": 2358,
+    "AvgSpendEUR": 487.3,
+    "CampaignSpendEUR": 7320,
+    "CampaignRevenueEUR": 18644.47
+  },
+  {
+    "Month": "Dec",
+    "OriginMarket": "Russia",
+    "Visitors": 19327,
+    "Bookings": 2976,
+    "AvgSpendEUR": 542.3,
+    "CampaignSpendEUR": 8220,
+    "CampaignRevenueEUR": 22577.98
+  }
+]
