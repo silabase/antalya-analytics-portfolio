@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>silabase | Antalya Analytics Portfolio</title>
+<style>
+:root{--navy:#11243c;--ink:#17243a;--muted:#60718a;--bg:#f3f6fb;--card:#fff;--line:#e1e8f0;--accent:#147d88}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(125deg,#10213a,#173b66);color:white;padding:42px max(20px,calc((100% - 1160px)/2))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:18px 0 10px}.lead{max-width:780px;color:#d4deeb;margin:0}
+select{font:inherit;border:1px solid #d5deea;border-radius:9px;padding:9px 12px;background:white;color:#17243a}
+main{max-width:1160px;margin:30px auto;padding:0 18px}.notice{background:#fff8e6;border:1px solid #efdfb2;color:#6b551c;border-radius:12px;padding:13px 16px;font-size:13px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 8px 26px #14233b09;display:flex;flex-direction:column}
+.tag{font-size:11px;letter-spacing:.04em;font-weight:800;color:#176c78;background:#e8f4f4;padding:5px 9px;border-radius:20px;align-self:flex-start}
+.card h2{font-size:21px;line-height:1.3;margin:14px 0 5px}.desc{color:var(--muted);margin:0 0 10px}.goal{font-size:14px;color:#3e4d63;margin:0}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;background:var(--navy);color:white;text-decoration:none;padding:10px 14px;border-radius:9px;font-weight:700;font-size:14px}.textlink{display:inline-block;color:#176c78;text-decoration:none;padding:10px 2px;font-size:14px;font-weight:650}
+footer{max-width:1160px;margin:0 auto;padding:25px 18px 40px;color:var(--muted);font-size:13px}
+[dir=rtl] body{text-align:right}[dir=rtl] .tag{letter-spacing:0}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding-top:30px;padding-bottom:30px}}
+</style></head>
+<body>
+<header><div class="top"><div style="font-weight:800;letter-spacing:.04em">SILABASE · ANALYTICS PORTFOLIO</div>
+<select id="language" aria-label="Select language"><option value="en">English</option><option value="fa">فارسی</option><option value="tr">Türkçe</option></select></div>
+<h1 id="headline">Analytics & AI Portfolio</h1><p class="lead" id="lead">Four interactive portfolio demos for healthcare, hospitality, sports and tourism businesses in Antalya.</p></header>
+<main><div class="notice" id="notice">Portfolio prototype. All bundled records are synthetic and for demonstration only. These browser demos are not hosted Power BI reports.</div>
+<div class="grid" id="projects"></div></main>
+<footer id="footer">Built for the silabase portfolio · Power BI · DAX · Power Query · Python · English / Persian / Turkish</footer>
+<script>
+const projects=[
+{slug:"mediclinic-ai-analytics",title:"MediClinic AI Analytics Hub",desc:{en:"Clinic operations, access, revenue and patient experience",fa:"عملیات کلینیک، دسترسی به خدمات، درآمد و تجربه بیمار",tr:"Klinik operasyonları, erişim, gelir ve hasta deneyimi"},goal:{en:"Explore appointments, no-shows, waiting time, department performance and patient satisfaction.",fa:"بررسی نوبت‌ها، عدم حضور، زمان انتظار، عملکرد بخش‌ها و رضایت بیماران.",tr:"Randevuları, gelmeme durumlarını, bekleme süresini, bölüm performansını ve hasta memnuniyetini inceleyin."}},
+{slug:"antalya-hotel-revenue-intelligence",title:"Antalya Hotel Revenue Intelligence",desc:{en:"Occupancy, pricing, booking channels and guest experience",fa:"اشغال اتاق، قیمت‌گذاری، کانال‌های رزرو و تجربه مهمان",tr:"Doluluk, fiyatlandırma, rezervasyon kanalları ve misafir deneyimi"},goal:{en:"Explore occupancy, ADR, RevPAR, cancellations and guest scores.",fa:"بررسی ضریب اشغال، ADR، RevPAR، لغو رزرو و امتیاز مهمان.",tr:"Doluluk, ADR, RevPAR, iptaller ve misafir puanlarını inceleyin."}},
+{slug:"sports-club-performance-studio",title:"Sports Club Performance Studio",desc:{en:"Team results, training load, attendance and club revenue",fa:"نتایج تیم، بار تمرین، حضور تماشاگر و درآمد باشگاه",tr:"Takım sonuçları, antrenman yükü, seyirci katılımı ve kulüp geliri"},goal:{en:"Explore team performance, training availability, injury days and ticket revenue.",fa:"بررسی عملکرد تیم، ظرفیت تمرین، روزهای مصدومیت و درآمد بلیت.",tr:"Takım performansını, antrenman uygunluğunu, sakatlık günlerini ve bilet gelirini inceleyin."}},
+{slug:"antalya-tourism-demand-insights",title:"Antalya Tourism Demand & Visitor Insights",desc:{en:"Visitor markets, seasonality, spend and campaign efficiency",fa:"بازار گردشگران، فصلی‌بودن، هزینه سفر و اثربخشی کمپین",tr:"Ziyaretçi pazarları, mevsimsellik, harcama ve kampanya verimliliği"},goal:{en:"Explore source markets, visitor demand, average spend and campaign return.",fa:"بررسی بازارهای مبدأ، تقاضای گردشگری، میانگین هزینه و بازده کمپین.",tr:"Kaynak pazarları, ziyaretçi talebini, ortalama harcamayı ve kampanya getirisini inceleyin."}}
+];
+const copy={
+en:{headline:"Analytics & AI Portfolio",lead:"Four interactive portfolio demos for healthcare, hospitality, sports and tourism businesses in Antalya.",notice:"Portfolio prototype. All bundled records are synthetic and for demonstration only. These browser demos are not hosted Power BI reports.",tag:"POWER BI · INTERACTIVE DEMO · EN / FA / TR",open:"Open live demo ↗",docs:"Documentation",footer:"Built for the silabase portfolio · Power BI · DAX · Power Query · Python · English / Persian / Turkish"},
+fa:{headline:"پورتفولیوی تحلیل داده و هوش مصنوعی",lead:"چهار دموی تعاملی برای کسب‌وکارهای سلامت، هتلداری، ورزش و گردشگری در آنتالیا.",notice:"نمونه‌کار نمایشی است. تمام داده‌ها ساختگی هستند و این دموهای مرورگری گزارش میزبانی‌شده Power BI نیستند.",tag:"پاور بی‌آی · دموی تعاملی · انگلیسی / فارسی / ترکی",open:"اجرای دموی زنده ↗",docs:"مستندات",footer:"نمونه‌کار silabase · Power BI · DAX · Power Query · Python · انگلیسی / فارسی / ترکی"},
+tr:{headline:"Veri Analitiği ve Yapay Zekâ Portföyü",lead:"Antalya'daki sağlık, konaklama, spor ve turizm işletmeleri için dört etkileşimli demo.",notice:"Portföy prototipidir. Tüm kayıtlar sentetiktir ve yalnızca gösterim amaçlıdır. Tarayıcı demoları barındırılan Power BI raporları değildir.",tag:"POWER BI · ETKİLEŞİMLİ DEMO · EN / FA / TR",open:"Canlı demoyu aç ↗",docs:"Dokümantasyon",footer:"silabase portföyü · Power BI · DAX · Power Query · Python · İngilizce / Farsça / Türkçe"}
+};
+function render(lang){
+const t=copy[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+document.getElementById("headline").textContent=t.headline;document.getElementById("lead").textContent=t.lead;document.getElementById("notice").textContent=t.notice;document.getElementById("footer").textContent=t.footer;
+document.getElementById("projects").innerHTML=projects.map(p=>`<article class="card"><span class="tag">${t.tag}</span><h2>${p.title}</h2><p class="desc">${p.desc[lang]}</p><p class="goal">${p.goal[lang]}</p><div class="links"><a class="btn" href="${p.slug}/demo.html">${t.open}</a><a class="textlink" href="${p.slug}/README${lang==="fa"?"_FA":lang==="tr"?"_TR":""}.md">${t.docs}</a></div></article>`).join("");
+}
+document.getElementById("language").addEventListener("change",e=>render(e.target.value));render("en");
+</script></body></html>
